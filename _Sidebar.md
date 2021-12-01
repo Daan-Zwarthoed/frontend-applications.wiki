@@ -19,6 +19,5 @@
 ### GridContext.js
 * [GridContext functies](https://github.com/Daan-Zwarthoed/frontend-applications/wiki/GridContext)
 
-### Concept 
-# Reflectie
+### Reflectie
 * [Reflectie](https://github.com/Daan-Zwarthoed/frontend-applications/wiki/reflectie)
