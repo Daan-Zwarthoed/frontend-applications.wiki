@@ -17,3 +17,9 @@
 
 ### Maandag 29 nov
 * Begonnen maken wiki en readme. 
+
+### Dinsdag 30 nov
+* code refactors
+* code comments
+* bug fixes
+* readme bijgewerkt
