@@ -89,3 +89,16 @@ function addElementOrNot(element, randomColor) {
 }
 ``` 
 Dit checkt of de buurman toegevoegd mag worden. Het checkt of de buurman bestaat, of de buurman dezelfde kleur heeft, een patroon element is en als het een andere bubbel is of het niet nog aan het groeien is met de transitioningelementsarray.
+```
+// Returns a random rgb
+// https://stackoverflow.com/questions/23095637/how-do-you-get-random-rgb-in-javascript
+function randomRGB() {
+  const randomBetween = (min, max) =>
+    min + Math.floor(Math.random() * (max - min + 1));
+  const r = randomBetween(0, 255);
+  const g = randomBetween(0, 255);
+  const b = randomBetween(0, 255);
+  return `rgb(${r}, ${g}, ${b})`;
+}
+```
+Dit maakt een random rgb kleur aan. Ik heb dit gestolen van [stackoverflow](https://stackoverflow.com/questions/23095637/how-do-you-get-random-rgb-in-javascript)
