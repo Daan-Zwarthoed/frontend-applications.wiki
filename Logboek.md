@@ -23,3 +23,7 @@
 * code comments
 * bug fixes
 * readme bijgewerkt
+
+### Woensdag 1 december
+* Code refactor en een irritante bug gefixt
+* Wiki geschreven
