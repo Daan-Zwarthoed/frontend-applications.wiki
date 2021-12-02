@@ -11,7 +11,7 @@ export default function drawPattern(chosenPattern, patternJSON) {
   });
 }
 ```
-Dit kijkt welk patroon de user heeft gekozen en activeert de maker van dat patroon.
+Dit kijkt welk patroon de user heeft gekozen en activeert de maker functie van dat patroon. Hij doet eerst start. dus vanaf welk startpunt het moet renderen en dan maakt hij het patroon zelf.
 
 ```
 // This function contains the loop for making the patterns posible
