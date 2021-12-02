@@ -101,4 +101,4 @@ function randomRGB() {
   return `rgb(${r}, ${g}, ${b})`;
 }
 ```
-Dit maakt een random rgb kleur aan. Ik heb dit gestolen van [stackoverflow](https://stackoverflow.com/questions/23095637/how-do-you-get-random-rgb-in-javascript)
+Dit maakt een random rgb kleur aan. Ik heb dit van [stackoverflow](https://stackoverflow.com/questions/23095637/how-do-you-get-random-rgb-in-javascript) genomen
