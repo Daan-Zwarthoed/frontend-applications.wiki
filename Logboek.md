@@ -27,3 +27,7 @@
 ### Woensdag 1 december
 * Code refactor en een irritante bug gefixt
 * Wiki geschreven
+
+### Donderdag 2 december
+* Spelling check gedaan op wiki
+* Alles ingeleverd
